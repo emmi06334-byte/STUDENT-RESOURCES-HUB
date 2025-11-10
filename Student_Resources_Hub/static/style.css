@@ -1,0 +1,152 @@
+/* --- General Page Styling --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom right, #e3f2fd, #bbdefb);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Header and Navbar --- */
+header {
+  background: linear-gradient(to right, #1976d2, #2196f3);
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  background-color: #1565c0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 30px;
+  font-weight: 500;
+  font-size: 17px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+nav a:hover {
+  background-color: #1e88e5;
+  border-radius: 6px;
+  transform: scale(1.05);
+}
+
+/* --- Main Container --- */
+.container {
+  background: white;
+  width: 90%;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  flex-grow: 1;
+}
+
+.container h2 {
+  color: #0d47a1;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* --- Form Elements --- */
+input[type="text"],
+input[type="number"],
+input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  background: linear-gradient(to right, #1976d2, #2196f3);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+button:hover {
+  background: linear-gradient(to right, #0d47a1, #1976d2);
+  transform: scale(1.02);
+}
+
+/* --- Paper Cards --- */
+.paper-card {
+  background: #f5faff;
+  padding: 18px;
+  margin: 15px 0;
+  border-left: 6px solid #1976d2;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.paper-card strong {
+  color: #0d47a1;
+  font-size: 16px;
+}
+
+.paper-card a {
+  display: inline-block;
+  margin-top: 8px;
+  margin-right: 12px;
+  text-decoration: none;
+  color: white;
+  background: #1976d2;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.paper-card a:hover {
+  background: #0d47a1;
+  transform: scale(1.05);
+}
+
+/* --- Flash Message --- */
+.flash {
+  background: #e3f2fd;
+  color: #1565c0;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* --- Footer --- */
+footer {
+  background: #1976d2;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  margin-top: auto;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Upload Question Paper</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>📘 Student Resource Hub</header>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/upload">Upload Paper</a>
+    <a href="/view">View Papers</a>
+  </nav>
+
+  <div class="container">
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        {% for msg in messages %}
+          <div class="flash">{{ msg }}</div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <h2>Upload Question Paper</h2>
+    <form method="POST" enctype="multipart/form-data">
+      <label>Subject:</label>
+      <input type="text" name="subject" required>
+
+      <label>Year:</label>
+      <input type="number" name="year" required>
+
+      <label>Select PDF File:</label>
+      <input type="file" name="file" accept=".pdf" required>
+
+      <button type="submit">Upload Paper</button>
+    </form>
+  </div>
+
+  <footer>© 2025 Student Resource Hub | Developed by [Your Name]</footer>
+</body>
+</html>
